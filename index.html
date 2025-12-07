@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MediBook — Landing</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="top">
+      <div class="brand">MediBook</div>
+      <div class="top-actions">
+        <button class="btn">Iniciar Sesión</button>
+        <button class="btn">Registro</button>
+      </div>
+    </header>
+
+    <main class="hero">
+      <div class="hero-left">
+        <div id="carouselExampleRide" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84eb3bafec0d436bc0890dec76" class="d-block w-100" alt="Bienvenida a MediBook">
+            </div>
+            <div class="carousel-item">
+              <img src="https://i1.sndcdn.com/artworks-Via38zGDva9eimGM-R6gKoA-t500x500.jpg" class="d-block w-100" alt="Gestiona tus citas médicas">
+            </div>
+            <div class="carousel-item">
+              <img src="https://tresubresdobles.com/wp-content/uploads/2021/02/skft-35f8d7af4ee9438731ea21a5a731a29b.jpg" class="d-block w-100" alt="Rápido y seguro">
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleRide" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+            <span class="visually-hidden">Anterior</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleRide" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+            <span class="visually-hidden">Siguiente</span>
+          </button>
+        </div>
+
+        <p class="lead">
+          Gestiona y organiza tus citas médicas con nosotros. Rápido, claro y accesible.
+        </p>
+
+        <hr class="divider">
+
+        <div class="hand">Para los pacientes:</div>
+        <p class="patient-text">
+          Esta plataforma te permite gestionar citas con tu médico de preferencia o buscar consultorios disponibles.
+          Podrás ver horarios, confirmar citas y recibir notificaciones.
+        </p>
+
+        <a class="cta" href="#reservar">¿Deseas agendar una cita?</a>
+      </div>
+
+    </main>
+
+    <section class="section">
+      <div class="feature-card">
+        <div class="avatar-circle">
+          <div>👤</div>
+        </div>
+        <div class="feature-content">
+          <h3 class="feature-title">Para los pacientes:</h3>
+          <p class="feature-text">
+            Con MediBook podrás crear un perfil, iniciar sesión y reservar citas con facilidad. 
+            Selecciona la especialidad, el médico y el horario que te convenga. 
+            Si hay cambios, recibirás una notificación.
+          </p>
+          <a id="reservar" class="cta" href="#!">Agendar una cita</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="feature-card">
+        <div class="avatar-circle">
+          <div>⚕️</div>
+        </div>
+        <div class="feature-content">
+          <h3 class="feature-title">Para los médicos:</h3>
+          <p class="feature-text">
+            Esta plataforma te facilitará el manejo y gestión de citas con tus pacientes. 
+            Mejora la comunicación, organiza tu agenda y ten toda la información importante 
+            en un solo lugar.
+          </p>
+          <a class="cta" href="#!">Empieza a gestionar tu trabajo</a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
