@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediBook | Dashboard Médico</title>
+    <link rel="stylesheet" href="/style.css"> 
+</head>
+<body>
+
+    <header class="dashboard-header">
+        <div class="header-container">
+            <h1 class="logo">MediBook ⚕️</h1>
+            <nav class="nav-menu">
+                <a href="#agenda">Agenda</a>
+                <a href="#perfil">Perfil</a>
+                <a href="#ajustes">Ajustes</a>
+                <a href="#logout" class="btn-logout">Cerrar Sesión</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="dashboard-main">
+        <div class="main-container">
+
+            <h2 class="welcome-title">Bienvenido(a), Dr(a). [Nombre del Médico]</h2>
+            <p class="summary-text">Resumen de Citas para Hoy, [Fecha Actual].</p>
+
+            <div class="stats-grid">
+                <div class="stat-card total">
+                    <h3>Citas Totales</h3>
+                    <p class="stat-number">12</p>
+                </div>
+                <div class="stat-card pending">
+                    <h3>Pendientes</h3>
+                    <p class="stat-number">4</p>
+                </div>
+                <div class="stat-card completed">
+                    <h3>Completadas</h3>
+                    <p class="stat-number">8</p>
+                </div>
+            </div>
+
+            <section class="patient-list-section">
+                <h3 class="section-title">Pacientes Agendados</h3>
+                
+                <table class="patient-table">
+                    <thead>
+                        <tr>
+                            <th>Hora</th>
+                            <th>Paciente</th>
+                            <th>Motivo</th>
+                            <th>Estado</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="appointment-row">
+                            <td data-label="Hora">09:00 AM</td>
+                            <td data-label="Paciente">Laura Mendoza</td>
+                            <td data-label="Motivo">Revisión general</td>
+                            <td data-label="Estado"><span class="status-pending">Pendiente</span></td>
+                            <td data-label="Acciones">
+                                <button class="btn-action start">Iniciar Consulta</button>
+                            </td>
+                        </tr>
+                        <tr class="appointment-row">
+                            <td data-label="Hora">10:00 AM</td>
+                            <td data-label="Paciente">Carlos Reyes</td>
+                            <td data-label="Motivo">Dolor de espalda</td>
+                            <td data-label="Estado"><span class="status-completed">Completada</span></td>
+                            <td data-label="Acciones">
+                                <button class="btn-action view">Ver Historial</button>
+                            </td>
+                        </tr>
+                        </tbody>
+                </table>
+            </section>
+
+        </div>
+    </main>
+
+</body>
+</html>

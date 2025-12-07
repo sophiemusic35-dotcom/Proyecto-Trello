@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/style.css">
+    <title>pacientes</title>
+</head>
+<body>
+    <section class="appointment-section">
+    <div class="appointment-card">
+        
+        <div class="avatar-circle">
+            <div>📅</div>
+        </div>
+        
+        <form class="appointment-content">
+            <h3 class="appointment-title">Agendar una Cita Médica</h3>
+            <p class="appointment-text">
+                Selecciona la especialidad, el médico y el horario que te convenga para gestionar tu reserva.
+            </p>
+            
+            <div class="input-group">
+                <label for="specialty">Especialidad Requerida:</label>
+                <select id="specialty" name="specialty" required>
+                    <option value="" disabled selected>Selecciona una especialidad</option>
+                    <option value="cardiologia">Cardiología</option>
+                    <option value="dermatologia">Dermatología</option>
+                    <option value="pediatria">Pediatría</option>
+                    <option value="medicina_general">Medicina General</option>
+                    </select>
+            </div>
+            
+            <div class="input-group">
+                <label for="doctor">Médico de Preferencia:</label>
+                <select id="doctor" name="doctor">
+                    <option value="" disabled selected>Selecciona un médico</option>
+                    </select>
+            </div>
+            
+            <div class="input-group">
+                <label for="date">Fecha de la Cita:</label>
+                <input type="date" id="date" name="date" required>
+            </div>
+            
+            <div class="input-group">
+                <label for="time">Hora de la Cita:</label>
+                <input type="time" id="time" name="time" min="08:00" max="17:00" required>
+            </div>
+            
+            <div class="input-group">
+                <label for="notes">Motivo de la Cita (Opcional):</label>
+                <textarea id="notes" name="notes" rows="3" placeholder="Describe brevemente el motivo de tu consulta..."></textarea>
+            </div>
+            
+            <button type="submit" id="reservar" class="cta-appointment">
+                Confirmar Reserva
+            </button>
+        </form>
+    </div>
+</section>
+</body>
+</html>
